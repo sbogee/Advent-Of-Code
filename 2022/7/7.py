@@ -17,7 +17,7 @@ def change_directory(command):
         directory[directory_name] = {}
         current.append(directory_name)
 
-def compute_dir_sizes(node: dict, path: str = "", sizes: dict[str, int] | None = None) -> dict[str, int]:
+def compute_dir_sizes(node, path = "", sizes = None):
     if sizes is None:
         sizes = {}
 
